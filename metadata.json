@@ -1,0 +1,7 @@
+{
+  "name": "Remix ClaroFin",
+  "description": "Gestión inteligente de finanzas personales en MXN con análisis IA de gastos hormiga, escáner de tickets, estados de cuenta, control Uber Eats, presupuestos con alertas push, pago de deudas y ahorro realista.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
